@@ -1,0 +1,15 @@
+{
+  "slug": "XiaZ",
+  "name": "夏榛",
+  "englishName": "XiaZ",
+  "wcaId": "2025XIAZ02",
+  "ccsId": "8700000000000004331",
+  "ccaId": "12939",
+  "oneId": "7886",
+  "knownCcsCompetitionIds": [
+    "8710100000000000306",
+    "8710100000000000216"
+  ],
+  "curatedFile": null,
+  "output": "./public/results.json"
+}
