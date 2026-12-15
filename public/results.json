@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-15T16:56:14.220Z",
+  "checkedAt": "2026-12-15T16:57:52.352Z",
   "profile": {
     "name": "夏榛",
     "englishName": "XiaZ",
@@ -1997,7 +1997,7 @@
   },
   "cca": {
     "status": "published",
-    "lastCheckMode": "bootstrap-full",
+    "lastCheckMode": "event-day-roster-hit",
     "competitions": [
       {
         "id": "194",
