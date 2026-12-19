@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-18T14:17:14.565Z",
+  "checkedAt": "2026-12-19T14:00:08.661Z",
   "profile": {
     "name": "夏榛",
     "englishName": "XiaZ",
@@ -182,7 +182,7 @@
       "position": 22,
       "totalCompetitors": 50,
       "medals": [],
-      "singleMark": "PR",
+      "singleMark": "CR",
       "official": "https://www.cubingsport.com/comps/grades?id=194"
     },
     {
@@ -2004,8 +2004,8 @@
         "name": "2026CCA江西冬季魔方赛",
         "date": "2026-12-13",
         "endDate": "2026-12-13",
-        "compStatus": 3,
-        "finalized": false
+        "compStatus": 4,
+        "finalized": true
       },
       {
         "id": "201",
@@ -2158,7 +2158,7 @@
         }
       ]
     },
-    "message": "已归档 5 场共 26 条 CCA 记录（4 场已定稿走缓存；每月首日拉赛程，赛事当日按名单抓取）。"
+    "message": "已归档 5 场共 26 条 CCA 记录（5 场已定稿走缓存；每月首日拉赛程，赛事当日按名单抓取）。"
   },
   "onecube": {
     "status": "published",
@@ -2299,5 +2299,14 @@
     ],
     "message": "已自动同步 7 场共 30 条 One魔方记录（中匈赛/SSL/地方与线上赛等）。"
   },
-  "notices": []
+  "notices": [
+    {
+      "type": "warn",
+      "message": "CCS 赛事 8710100000000000216 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000216/results"
+    },
+    {
+      "type": "warn",
+      "message": "CCS 赛事 8710100000000000401 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000401/results"
+    }
+  ]
 }
