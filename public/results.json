@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-21T14:22:27.930Z",
+  "checkedAt": "2026-12-22T14:20:30.077Z",
   "profile": {
     "name": "夏榛",
     "englishName": "XiaZ",
@@ -1997,7 +1997,7 @@
   },
   "cca": {
     "status": "published",
-    "lastCheckMode": "event-day-roster-skip",
+    "lastCheckMode": "idle-skip",
     "competitions": [
       {
         "id": "194",
@@ -2307,10 +2307,6 @@
     {
       "type": "warn",
       "message": "CCS 赛事 8710100000000000216 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000216/results"
-    },
-    {
-      "type": "warn",
-      "message": "CCS 赛事 8710100000000000401 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000401/results"
     }
   ]
 }
