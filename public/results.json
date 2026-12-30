@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-29T20:55:06.014Z",
+  "checkedAt": "2026-12-30T20:23:42.401Z",
   "profile": {
     "name": "夏榛",
     "englishName": "XiaZ",
@@ -1735,6 +1735,25 @@
       "official": "https://ss.sxmfxh.com/#/comp?id=1431"
     },
     {
+      "id": "ccs-8713900000000004025",
+      "source": "CCS",
+      "platform": "中国魔方运动数字平台",
+      "competition": "2025年中国魔方运动巡回赛系列活动（武汉站）-个人单项",
+      "city": "湖北省武汉市蔡甸区融媒体中心（新福路8号）",
+      "country": "CN",
+      "date": "2025-08-23",
+      "event": "mirror",
+      "eventName": "三阶镜面",
+      "round": "第一轮",
+      "format": "单次",
+      "attempts": [],
+      "best": 3612,
+      "average": null,
+      "position": null,
+      "medals": [],
+      "official": "https://www.cubesports.cc/events/8710100000000000216/results"
+    },
+    {
       "id": "ccs-8713000000000001352",
       "source": "CCS",
       "platform": "中国魔方运动数字平台",
@@ -1993,7 +2012,7 @@
         "endDate": "2025-08-24"
       }
     ],
-    "message": "已自动同步 1 条 CCS（棋牌中心）公开记录。"
+    "message": "已自动同步 2 条 CCS（棋牌中心）公开记录。"
   },
   "cca": {
     "status": "published",
@@ -2300,14 +2319,6 @@
     "message": "已自动同步 7 场共 30 条 One魔方记录（中匈赛/SSL/地方与线上赛等）。"
   },
   "notices": [
-    {
-      "type": "warn",
-      "message": "CCS 赛事 8710100000000000306 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000306/results"
-    },
-    {
-      "type": "warn",
-      "message": "CCS 赛事 8710100000000000216 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000216/results"
-    },
     {
       "type": "warn",
       "message": "CCS 赛事 8710100000000000217 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000217/results"
