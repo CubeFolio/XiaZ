@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2027-01-01T00:59:19.235Z",
+  "checkedAt": "2027-01-01T20:58:08.209Z",
   "profile": {
     "name": "夏榛",
     "englishName": "XiaZ",
@@ -11,6 +11,31 @@
     "wcaProfile": "https://www.worldcubeassociation.org/persons/2025XIAZ02"
   },
   "records": [
+    {
+      "id": "one-1845-41-r1",
+      "source": "线上赛",
+      "platform": "One魔方",
+      "competition": "2027One智能魔方线上月赛新年赛",
+      "city": "线上赛",
+      "country": "CN",
+      "date": "2027-01-01",
+      "event": "smart333",
+      "eventName": "智能三阶",
+      "round": "决赛",
+      "format": "Ao5",
+      "attempts": [
+        1089,
+        942,
+        885,
+        889,
+        919
+      ],
+      "best": 885,
+      "average": 917,
+      "position": null,
+      "medals": [],
+      "official": "https://ss.sxmfxh.com/#/comp?id=1845"
+    },
     {
       "id": "cca-v1-194-43-r2",
       "source": "CCA",
@@ -2162,6 +2187,25 @@
     "status": "published",
     "competitions": [
       {
+        "id": "1845",
+        "name": "2027One智能魔方线上月赛新年赛",
+        "date": "2027-01-01",
+        "source": "线上赛",
+        "finalized": false,
+        "compMeta": {
+          "c_id": 1845,
+          "c_name": "2027One智能魔方线上月赛新年赛",
+          "c_date": "2027-01-01",
+          "c_type": 1,
+          "province": "线上",
+          "city": "线上",
+          "event_round": "41-1,90-1",
+          "event_formart": "41-1,90-5",
+          "info_text": "<h3 style=\"text-align: center;\"><span style=\"color: rgb(146, 84, 222);\">星座主题 ✿ 特色线上赛</span></h3><p><br></p><p style=\"text-align: center;\"><span style=\"color: rgb(211, 173, 247);\"><strong>陪你开启我们的2027</strong></span></p><p style=\"text-align: center;\"><br></p><h1 style=\"text-align: center;\"><span style=\"color: rgb(211, 173, 247);\"><strong>新年赛来啦</strong></span></h1><p style=\"text-align: center;\"><br></p><p style=\"text-align: center;\"><span style=\"color: rgb(211, 173, 247);\"><u>. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .</u></span></p><p style=\"text-align: cent"
+        },
+        "podiumHits": []
+      },
+      {
         "id": "1775",
         "name": "2026One智能魔方线上月赛——天秤星座场（CubeStation）",
         "date": "2026-10-10",
@@ -2295,9 +2339,17 @@
         "podiumHits": []
       }
     ],
-    "message": "已自动同步 7 场共 30 条 One魔方记录（中匈赛/SSL/地方与线上赛等）。"
+    "message": "已自动同步 8 场共 31 条 One魔方记录（中匈赛/SSL/地方与线上赛等）。"
   },
   "notices": [
+    {
+      "type": "warn",
+      "message": "CCS 赛事 8710100000000000306 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000306/results"
+    },
+    {
+      "type": "warn",
+      "message": "CCS 赛事 8710100000000000216 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000216/results"
+    },
     {
       "type": "warn",
       "message": "CCS 赛事 8710100000000000217 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000217/results"
